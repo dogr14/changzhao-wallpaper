@@ -1,0 +1,5 @@
+00:00.437  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot02_fire_v02.blend"
+{'verified_frames': 240, 'images_packed': ['acer_v03.png', 'hall.png', 'portrait.png'], 'vdb_frame_links': 3600, 'vdb_files_loaded': 200, 'fire_offsets': {'West 01 | fire': 6, 'West 02 | fire': 97, 'West 03 | fire': 36, 'West 04 | fire': 151, 'West 05 | fire': 53, 'West 06 | fire': 169, 'West 07 | fire': 125, 'East 01 | fire': 18, 'East 02 | fire': 66, 'East 03 | fire': 142, 'East 04 | fire': 110, 'East 05 | fire': 184, 'East 06 | fire': 88, 'East 07 | fire': 4
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

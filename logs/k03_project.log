@@ -1,0 +1,11 @@
+00:00.469  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot03_katana_v03.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+Camera map (199, 161, 3)
+Image Texture ['<bpy_float[3], NodeSocketVector.default_value>'] (-1305.0, 380.0)
+Image Texture.001 ['Vector Math'] (-1305.0, -58.0)
+Color [] (-1015.0, 735.0)
+Image Texture.002 ['Vector Math.004'] (-1492.0, -693.0)
+Mix Shader ['运算.006', 'Transparent BSDF', '混合着色器'] (315.0, 264.0)
+运算.002 ['运算', '0.33000001311302185', '173.39999389648438'] (-1750.0, -1405.0)
+运算.009 ['运算.001', '0.4000000059604645', '-1414.48291015625'] (-1010.0, 1565.0)
+混合着色器 ['0.0949999988079071', 'Emission', '漫射 BSDF'] (630.0, 463.0)

@@ -1,0 +1,16 @@
+E:\changzhao\scripts\build_shot01.py:39: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:01.109  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0240.png'
+00:01.391  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0224.png'
+00:01.703  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0226.png'
+00:02.000  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0228.png'
+00:02.312  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0230.png'
+00:02.625  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0232.png'
+00:02.937  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0234.png'
+00:03.266  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0236.png'
+00:03.547  render           | Saved: 'E:\changzhao\05_render\preview\shot01\f0238.png'
+Info: Packed 1 file(s)
+Info: Saved as "shot01_layout_v01.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

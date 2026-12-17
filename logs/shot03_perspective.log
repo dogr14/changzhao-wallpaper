@@ -1,0 +1,7 @@
+00:01.125  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:12.046  render           | Saved: 'E:\changzhao\05_render\preview\shot03_study_r2\structure.png'
+Checked geometry [1220.0, 320.0] [-4916.03, 320.01]
+Info: Saved as "shot03_perspective_r2.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,13 @@
+00:00.485  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot01_stone_v06.blend"
+E:\changzhao\scripts\finish_scene_v06.py:134: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=b.data.materials.new(name);mat.use_nodes=True;mat.cycles.emission_sampling='NONE'
+E:\changzhao\scripts\finish_scene_v06.py:192: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  nt=s.compositing_node_group
+00:02.157  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.735  render           | Saved: 'E:\changzhao\05_render\preview\two_act_loop_v06\hd\f0085.png'
+00:09.375  render           | Saved: 'E:\changzhao\05_render\preview\two_act_loop_v06\hd\f0169.png'
+00:10.797  render           | Saved: 'E:\changzhao\05_render\preview\two_act_loop_v06\hd\f0013.png'
+00:12.000  render           | Saved: 'E:\changzhao\05_render\preview\two_act_loop_v06\hd\f0238.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,5 @@
+Alpha issues {}
+shot01_detail_v05 {'frames': 294, 'seconds': 9.8, 'size_bytes': 7195235, 'Mbit_s': 5.874, 'decoder': 'h264', 'format': 'yuv420p(tv, bt709/bt709/iec61966-2-1, progressive)'}
+shot01_cut_v05 {'frames': 240, 'seconds': 8.0, 'size_bytes': 5386843, 'Mbit_s': 5.387, 'decoder': 'h264', 'format': 'yuv420p(tv, bt709/bt709/iec61966-2-1, progressive)'}
+maple_to_bridge_v05 {'frames': 114, 'seconds': 3.8, 'size_bytes': 3552481, 'Mbit_s': 7.479, 'decoder': 'h264', 'format': 'yuv420p(tv, bt709/bt709/iec61966-2-1, progressive)'}
+{1: 46.491, 66: 50.412, 89: 52.366, 127: 27.739, 168: 46.511, 193: 49.297, 205: 49.197, 219: 48.885, 230: 43.763, 240: 33.515, 241: 33.472, 258: 31.702, 280: 29.922, 294: 30.634} {240: {'minimum': 251, 'mean': 254.99913411458334}, 241: {'minimum': 254, 'mean': 254.9999945746528}}

@@ -1,0 +1,15 @@
+{'frame': 350, 'alpha_under_255': 9, 'mean_y': 41.35}
+{'frame': 360, 'alpha_under_255': 3, 'mean_y': 40.891}
+{'frame': 370, 'alpha_under_255': 3, 'mean_y': 45.506}
+{'frame': 380, 'alpha_under_255': 4, 'mean_y': 51.357}
+{'frame': 390, 'alpha_under_255': 4, 'mean_y': 55.136}
+{'frame': 400, 'alpha_under_255': 7, 'mean_y': 56.544}
+{'frame': 410, 'alpha_under_255': 5, 'mean_y': 55.93}
+{'frame': 420, 'alpha_under_255': 0, 'mean_y': 56.435}
+{'frame': 430, 'alpha_under_255': 0, 'mean_y': 53.137}
+{'frame': 440, 'alpha_under_255': 1, 'mean_y': 49.133}
+{'frame': 450, 'alpha_under_255': 3, 'mean_y': 51.146}
+{'frame': 460, 'alpha_under_255': 0, 'mean_y': 79.708}
+{'frame': 470, 'alpha_under_255': 0, 'mean_y': 171.33}
+{'frame': 480, 'alpha_under_255': 0, 'mean_y': 202.977}
+{'size': (3840, 2160), 'frames': 480, 'fps': 30, 'seconds': 16, 'bytes': 58070381, 'duplicate_frames': 0, 'quarter_size_rgb_mae': {480: 1.4833, 1: 1.2508, 2: 1.2072, 240: 1.5951, 241: 0.6475, 242: 1.8726, 407: 2.3168, 408: 2.2822, 409: 2.2666}}

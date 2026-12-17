@@ -1,0 +1,5 @@
+Alpha exceptions [] Covered [742, 743, 744, 745, 746, 747, 748, 749]
+Handoff {'240-241': {'mean_luma_delta': 0.044, 'rgb_mae': 0.3569}, '358-359': {'mean_luma_delta': 0.101, 'rgb_mae': 0.6302}, '480-481': {'mean_luma_delta': 0.713, 'rgb_mae': 0.8594}, '745-746': {'mean_luma_delta': 3.776, 'rgb_mae': 3.8834}, '780-1': {'mean_luma_delta': 0.049, 'rgb_mae': 0.5694}}
+shot03_gallery_v01 {'duration': 10.0, 'frames': 300, 'codec': 'h264', 'size': (1280, 720), 'fps': 30, 'bytes': 7252715, 'average_mbps': 5.802, 'decoded_rgb_mae': {'745-746': 3.4003}}
+wallpaper_01_02_03_v01 {'duration': 26.0, 'frames': 780, 'codec': 'h264', 'size': (1280, 720), 'fps': 30, 'bytes': 18277089, 'average_mbps': 5.624, 'decoded_rgb_mae': {'480-481': 0.196, '745-746': 3.3984, '780-1': 1.5989}}
+cut_review {'duration': 7.0, 'frames': 210, 'codec': 'h264', 'size': (1280, 720), 'fps': 30, 'bytes': 4612083, 'average_mbps': 5.271, 'decoded_rgb_mae': {'480-481': 0.1894, '745-746': 3.4019, '780-1': 0.5945}}

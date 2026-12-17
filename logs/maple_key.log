@@ -1,0 +1,27 @@
+00:00.546  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot01_maple_v03.blend"
+00:01.265  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.296  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0001.png'
+00:05.546  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0041.png'
+00:05.781  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0066.png'
+00:06.000  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0085.png'
+00:06.265  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0099.png'
+00:06.515  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0127.png'
+00:06.750  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0164.png'
+00:06.984  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0189.png'
+00:07.218  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0205.png'
+00:07.453  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0212.png'
+00:07.687  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0219.png'
+00:07.921  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0225.png'
+00:08.156  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0230.png'
+00:08.375  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0234.png'
+00:08.546  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0237.png'
+00:08.718  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0240.png'
+00:08.890  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0241.png'
+00:09.078  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0245.png'
+00:09.343  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0250.png'
+00:09.609  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0256.png'
+00:09.859  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0270.png'
+00:10.109  render           | Saved: 'E:\changzhao\05_render\preview\shot01_leaves\key\f0294.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

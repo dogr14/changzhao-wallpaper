@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>雪椿 · 枫林与月下道场</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#100e19;overflow:hidden;user-select:none}
+video,canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+video{object-fit:contain}
+canvas{filter:blur(5vmin) brightness(.56) saturate(.88);transform:scale(1.28)}
+#seal{position:fixed;bottom:max(env(safe-area-inset-bottom),min(14vh,clamp(60px,6vh,110px)));left:50%;transform:translateX(-50%);width:clamp(44px,5.3vmin,100px);aspect-ratio:1;padding:0;background:none;border:none;border-radius:50%;color:#ffdf9e;cursor:pointer;touch-action:manipulation;opacity:.84;transition:opacity .25s}
+#seal:hover,#seal:focus-visible,#seal[data-still=true]{opacity:1}
+#seal:focus-visible{outline:2px solid #fff4cd;outline-offset:5px}
+svg{display:block;overflow:visible;width:100%;height:100%;filter:drop-shadow(0 2px 4px #080515ad);transition:transform .25s}
+#seal:hover svg{transform:scale(1.09)}
+#seal:active svg{transform:scale(.96)}
+#seal[data-still=true] .stop,#seal[data-still=false] .play{display:none}
+#seal:hover .plate,#seal[data-still=true] .plate{fill:#401f2bf5}
+.plate{transition:fill .25s}
+#notice{position:fixed;bottom:20%;left:50%;transform:translateX(-50%);color:#ffe6b5;background:#180f19dd;padding:10px;border-radius:8px;font:14px sans-serif}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas hidden width="256" height="144" aria-hidden="true"></canvas>
+<video muted loop playsinline preload="auto" poster="preview.jpg" src="snow.webm" disablepictureinpicture></video>
+<button id="seal" type="button" aria-label="播放" data-still="true">
+<svg viewBox="0 0 60 60" aria-hidden="true">
+<defs>
+<linearGradient id="metal" x2=".35" y2="1"><stop stop-color="#fff5c6"/><stop offset=".58" stop-color="#edbd72"/><stop offset="1" stop-color="#b87b48"/></linearGradient>
+<linearGradient id="wing"><stop stop-color="#ffda96"/><stop offset="1" stop-color="#ffda96" stop-opacity="0"/></linearGradient>
+<g id="ornament"><path d="M61 30H109" stroke="url(#wing)" stroke-width="1.25"/><path d="M60 30l5-3 5 3-5 3zM74 30l2-2 2 2-2 2z" fill="url(#metal)"/></g>
+</defs>
+<use href="#ornament"/><use href="#ornament" transform="translate(60 0) scale(-1 1)"/>
+<circle class="plate" cx="30" cy="30" r="25.5" fill="#171321ed" stroke="url(#metal)" stroke-width="1.4"/>
+<circle cx="30" cy="30" r="22.3" stroke="#ffdd9e" opacity=".44" fill="none" stroke-width=".75"/>
+<path d="M12 7A29 29 0 0 1 48 7M48 53A29 29 0 0 1 12 53" fill="none" stroke="url(#metal)" stroke-width="1"/>
+<path d="M30 54l3 3-3 3-3-3z" fill="url(#metal)"/>
+<g transform="translate(30 4) rotate(-18) scale(.8)">
+<path d="M0 5L-8 7 -5 3 -12 -1 -5 -1 -8 -7 -2 -3 0 -11 2 -3 8 -7 5 -1 12 -1 5 3 8 7Z" fill="#c4402d" stroke="#ffcf89" stroke-width=".9"/>
+<path d="M0 11V-5M-5 0L0 4 5 0" stroke="#ffc17e" stroke-width="1" fill="none"/>
+</g>
+<g fill="url(#metal)" class="stop"><rect x="21.5" y="20" width="5.5" height="20" rx="1.5"/><rect x="33" y="20" width="5.5" height="20" rx="1.5"/></g>
+<path class="play" fill="url(#metal)" d="M24 20Q24 18 26 19L42 29Q44 30 42 31L26 41Q24 42 24 40Z"/>
+</svg></button>
+<div id="notice" role="status" hidden>无法播放，请检查 snow.webm 文件和 VP9 支持。</div>
+<script>
+const film=document.querySelector('video'), bg=document.querySelector('canvas'), key=document.querySelector('button');
+const ctx=bg.getContext('2d',{alpha:false});
+let userPaused=false,hostPaused=false,blocked=false,last=-1;
+function paint(){
+ if(bg.hidden||film.readyState<2)return;
+ const ratio=innerWidth/innerHeight, w=film.videoWidth,h=film.videoHeight;
+ const sw=Math.min(w,h*ratio),sh=Math.min(h,w/ratio);
+ ctx.drawImage(film,(w-sw)/2,(h-sh)/2,sw,sh,0,0,bg.width,bg.height);
+ last=film.currentTime;
+}
+function fit(){
+ bg.hidden=Math.abs(innerWidth-innerHeight*16/9)<1;
+ if(!bg.hidden){
+ const scale=256/Math.max(innerWidth,innerHeight);
+ bg.width=Math.max(1,Math.round(innerWidth*scale));
+ bg.height=Math.max(1,Math.round(innerHeight*scale));
+ paint();
+ }
+}
+function tick(){
+ if(!film.paused&&!bg.hidden&&Math.abs(film.currentTime-last)>.065)paint();
+ if(!film.paused&&!bg.hidden)timer=requestAnimationFrame(tick);
+}
+let timer;
+function restart(){cancelAnimationFrame(timer);tick()}
+function label(){
+ const still=film.paused||blocked;
+ key.dataset.still=String(still);
+ key.setAttribute('aria-label',still?'继续播放':'暂停播放');
+ restart();
+}
+function sync(){
+ if(userPaused||hostPaused||document.hidden){film.pause();return}
+ blocked=false;
+ film.play().catch(e=>{if(e.name!=='AbortError'){blocked=true;label()}});
+}
+window.wallpaperPropertyListener={setPaused(value){hostPaused=value;sync()}};
+key.addEventListener('click',()=>{userPaused=!film.paused&&!blocked;sync()});
+film.addEventListener('play',label);
+film.addEventListener('pause',label);
+film.addEventListener('loadeddata',paint);
+film.addEventListener('error',()=>{document.querySelector('#notice').hidden=false;label()});
+window.addEventListener('resize',()=>{fit();restart()});
+document.addEventListener('visibilitychange',sync);
+film.muted=true;fit();sync();
+</script>
+</body></html>

@@ -1,0 +1,5 @@
+00:00.797  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot02_dojo_v01.blend"
+{'verified_frames': 240, 'packed': True, 'anchor_error_m': 0, 'upper_edge_max': -0.01570570468902588, 'lower_edge_min': 1.0070931911468506, 'eye_proximity': [], 'petal_count': 22, 'wall_torches': 14, 'near_delta_px': [33.37, 37.54], 'far_delta_px': [-0.36, 6.19], 'points': {241: {'z': 0.0, 'eye_left_px': [925.31, 486.6], 'eye_right_px': [1027.47, 486.6], 'focus_m': 0.19, 'near_torch': [87.85, 335.84], 'far_torch': [783.76, 498.74]}, 258: {'z': 0.005, 'eye_left_
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

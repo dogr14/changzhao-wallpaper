@@ -1,0 +1,6 @@
+00:00.516  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot02_lantern_v03.blend"
+petals: [] anchors 0 1.0070931911468506 -0.01570570468902588
+{'verified_frames': 240, 'covered_by_paper': [475, 476, 477, 478, 479, 480], 'nearest_wick_to_eye_px': 380.33, 'lantern_objects': 158, 'stationary_wick': True, 'images_packed': ['acer_v03.png', 'hall.png', 'paper.png', 'portrait.png'], 'vdb_frame_links': 3360, 'vdb_files_loaded': 200, 'fire_offsets': {'West 01 | fire': 6, 'West 02 | fire': 97, 'West 03 | fire': 36, 'West 04 | fire': 151, 'West 05 | fire': 53, 'West 06 | fire': 169, 'West 07 | fire': 125, 'East 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

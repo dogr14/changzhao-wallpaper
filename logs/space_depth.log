@@ -1,0 +1,9 @@
+00:00.547  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot01_space_v02.blend"
+00:01.172  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+E:\changzhao\scripts\render_shot01_space.py:39: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  nt=s.compositing_node_group
+00:03.704  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\depth_0001.png'
+RENDER [('NVIDIA GeForce RTX 2060', 'OPTIX')]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

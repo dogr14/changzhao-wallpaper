@@ -1,0 +1,7 @@
+blender: E:\blender\blender.exe
+canvas: [960, 540]
+fps: 30
+frames: 600
+lens_mm: 50
+travel: 0.075
+depths: [7, 5, 4]

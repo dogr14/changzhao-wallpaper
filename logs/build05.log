@@ -1,0 +1,12 @@
+00:00.547  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot01_bridge_v04.blend"
+PANELS {'DSC_2469 | hand-fit relief': {'faces': 41302, 'vertices': 41858, 'fields': ['Rest', 'Wind | pendulum', 'Wind | tress ends', 'Pink | wind', 'Pink | follow through', 'Breath | ribs and shoulder', 'Cloth | delayed folds']}, 'Hair | left silver tips': {'faces': 1225, 'vertices': 1337, 'fields': ['Rest', 'Wind | pendulum', 'Wind | tress ends', 'Pink | wind', 'Pink | follow through', 'Breath | ribs and shoulder', 'Cloth | delayed folds']}, 'Cord | left bow and tails': {'faces': 475, 'vertices': 544, 'fields': ['Rest', 'Wind | pendulum', 'Wind | tress ends', 'Pink | wind', 'Pink | follow through', 'Breath | ribs and shoulder', 'Cloth | delayed folds']}, 'Cord | right pink loop': {'faces': 558, 'vertices': 608, 'fields': ['Rest', 'Pink | wind', 'Pink | follow through']}}
+E:\changzhao\scripts\build_shot01_detail.py:75: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+LANTERN 13
+信息: 已删除 119 个数据块
+信息: 已打包 2 个文件
+信息: 已另存为 "shot01_detail_v05.blend"
+SAVED E:\changzhao\04_blender\scenes\shot01_detail_v05.blend {'A1_wet.png': [3344, 1882], 'A2_wet.png': [3344, 1882], 'acer_v03.png': [1254, 1254], 'hydra.png': [1536, 1024], 'maple.png': [1536, 1024], 'portrait.png': [8256, 5504]} {'glide': 42, 'flutter': 52, 'tumble': 24}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

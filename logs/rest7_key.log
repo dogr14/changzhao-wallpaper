@@ -1,0 +1,8 @@
+00:00.453  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot03_light_v06.blend"
+00:01.297  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.813  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery_v07\key\f0674.png'
+信息: 已删除 3 个数据块
+信息: 已另存为 "shot03_rest_v07.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

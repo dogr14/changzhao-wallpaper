@@ -1,0 +1,21 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "free_GiB": 680.5,
+  "blender_python_devices": [
+    "5.3.1",
+    "3.13.13",
+    [
+      [
+        "NVIDIA GeForce RTX 2060",
+        "OPTIX"
+      ],
+      [
+        "Intel Core i7-9750H CPU @ 2.60GHz",
+        "CPU"
+      ]
+    ]
+  ],
+  "ffmpeg": "9.0.2-essentials_build-www.gyan.dev",
+  "gpu": "name, memory.total [MiB], driver_version\nNVIDIA GeForce RTX 2060, 6144 MiB, 617.42"
+}

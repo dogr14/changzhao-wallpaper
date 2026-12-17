@@ -1,0 +1,12 @@
+{'frame': 260, 'alpha_under_255': 2, 'mean_y': 57.29}
+{'frame': 280, 'alpha_under_255': 2, 'mean_y': 57.24}
+{'frame': 300, 'alpha_under_255': 3, 'mean_y': 55.983}
+{'frame': 320, 'alpha_under_255': 1, 'mean_y': 52.085}
+{'frame': 340, 'alpha_under_255': 1, 'mean_y': 45.125}
+{'frame': 360, 'alpha_under_255': 1, 'mean_y': 40.993}
+{'frame': 380, 'alpha_under_255': 4, 'mean_y': 51.477}
+{'frame': 400, 'alpha_under_255': 0, 'mean_y': 56.66}
+{'frame': 420, 'alpha_under_255': 0, 'mean_y': 56.511}
+{'frame': 440, 'alpha_under_255': 0, 'mean_y': 49.261}
+{'frame': 460, 'alpha_under_255': 1, 'mean_y': 79.722}
+{'frame': 480, 'alpha_under_255': 0, 'mean_y': 209.226}

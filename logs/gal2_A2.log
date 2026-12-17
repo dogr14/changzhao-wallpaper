@@ -1,0 +1,10 @@
+00:00.484  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot02_lantern_v03.blend"
+00:01.156  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:02.062  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery_v02\A\alpha\f0310.png'
+00:02.266  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery_v02\A\alpha\f0410.png'
+00:02.469  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery_v02\A\alpha\f0445.png'
+信息: 已删除 291 个数据块
+信息: 已另存为 "shot02_sakura_A_v02.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

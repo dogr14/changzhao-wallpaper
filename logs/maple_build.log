@@ -1,0 +1,12 @@
+00:00.625  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot01_space_v02.blend"
+E:\changzhao\scripts\build_shot01_maple.py:51: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m.use_nodes:
+E:\changzhao\scripts\build_shot01_maple.py:97: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+信息: 已删除 102 个数据块
+信息: 已打包 2 个文件
+信息: 已另存为 "shot01_maple_v03.blend"
+SAVED E:\changzhao\04_blender\scenes\shot01_maple_v03.blend 118
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

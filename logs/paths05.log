@@ -1,0 +1,5 @@
+00:00.578  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot01_detail_v05.blend"
+{'panels': 4, 'unique_faces': 43560, 'seam_vertices': 366, 'max_gap_m': 0, 'max_pin_error_m': 0, 'ranges_xy_px_depth_mm': {'silver_tip': [16.9487, 4.3951, 11.1264], 'left_cord': [19.2686, 7.5986, 10.904], 'right_cord': [13.2494, 5.7615, 7.9869], 'ribcage': [2.4625, 6.4242, 11.71], 'sleeve': [5.1787, 6.3113, 9.5111]}, 'ambient': 118, 'torso_passes': [99, 100, 101, 102, 103, 105, 106, 107], 'brief_lift_samples': 39, 'projection_samples': 4452, 'possible_eye_overlaps': [], 'other_leaves_in_solo': [], 'bridge_only_frames': 54, 'packed': True}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

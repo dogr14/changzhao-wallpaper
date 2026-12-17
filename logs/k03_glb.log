@@ -1,0 +1,76 @@
+00:00.625  blend            | Read blend: "E:\changzhao\04_blender\scenes\katana_study_v03.blend"
+警告: 物体 'Gallery | hand registration' 没有已解算网格数据
+警告: 物体 'Wind | pendant 1' 没有已解算网格数据
+警告: 物体 'Wind | pendant 2' 没有已解算网格数据
+INFO Draco is available, use library at E:\blender\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at E:\blender\blender.shared\bf_intern_meshopt_bridge.dll
+21:38:51 | INFO: Starting glTF 2.0 export
+21:38:51 | INFO: Extracting primitive: 01 | Gilt silhouette
+21:38:51 | INFO: Primitives created: 1
+21:38:51 | INFO: Extracting primitive: 02 | Lilac woven relief
+21:38:51 | INFO: Primitives created: 1
+21:38:51 | INFO: Extracting primitive: 03 | Upper gold trim
+21:38:51 | INFO: Primitives created: 1
+21:38:51 | INFO: Extracting primitive: 04 | Gilt leaf • swept ink and silver
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: 06 | Thin oval • brushed rim
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: 07 | Dark lacquer beneath gilt
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Fine leaf border
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Fine leaf border.001
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Gilt loop
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Gilt loop.001
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Gilt loop.002
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Lavender enamel | tiny crest
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Old gold bead
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Old gold bead.001
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Old gold bead.002
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Old gold bead.003
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Tassel | suspended gilt
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Twin silk thread
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Tassel | suspended gilt.001
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Extracting primitive: Twin silk thread.001
+21:38:52 | INFO: Primitives created: 1
+21:38:52 | INFO: Finished glTF 2.0 export in 0.2499847412109375 s
+
+Packed 20 meshes 8 materials 1 images 2161196 bytes
+21:38:52 | INFO: Data are loaded, start creating Blender stuff
+21:38:52 | INFO: Blender create Mesh node 01 | Gilt silhouette
+21:38:52 | INFO: Blender create Mesh node 02 | Lilac woven relief
+21:38:52 | INFO: Blender create Mesh node 03 | Upper gold trim
+21:38:52 | INFO: Blender create Mesh node 04 | Gilt leaf • swept ink and silver
+21:38:52 | INFO: Blender create Mesh node 06 | Thin oval • brushed rim
+21:38:52 | INFO: Blender create Mesh node 07 | Dark lacquer beneath gilt
+21:38:52 | INFO: Blender create Mesh node Fine leaf border
+21:38:52 | INFO: Blender create Mesh node Fine leaf border.001
+21:38:52 | INFO: Blender create Mesh node Gilt loop
+21:38:52 | INFO: Blender create Mesh node Gilt loop.001
+21:38:52 | INFO: Blender create Mesh node Gilt loop.002
+21:38:52 | INFO: Blender create Mesh node Lavender enamel | tiny crest
+21:38:52 | INFO: Blender create Mesh node Old gold bead
+21:38:52 | INFO: Blender create Mesh node Old gold bead.001
+21:38:52 | INFO: Blender create Mesh node Old gold bead.002
+21:38:52 | INFO: Blender create Mesh node Old gold bead.003
+21:38:52 | INFO: Blender create Mesh node Tassel | suspended gilt
+21:38:52 | INFO: Blender create Mesh node Twin silk thread
+21:38:52 | INFO: Blender create Mesh node Tassel | suspended gilt.001
+21:38:52 | INFO: Blender create Mesh node Twin silk thread.001
+21:38:52 | INFO: glTF import finished in 0.20s
+GLB import verified 20 mesh objects
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

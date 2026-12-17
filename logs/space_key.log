@@ -1,0 +1,15 @@
+00:00.844  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot01_space_v02.blend"
+00:01.719  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:17.360  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\key_0168.png'
+00:26.313  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\off_0168.png'
+00:30.281  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\key_0001.png'
+00:35.860  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\key_0085.png'
+00:39.781  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\key_0127.png'
+00:45.656  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\key_0157.png'
+00:50.985  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\key_0205.png'
+00:54.625  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\key_0235.png'
+00:56.250  render           | Saved: 'E:\changzhao\05_render\preview\shot01_space\key_0240.png'
+RENDER [('NVIDIA GeForce RTX 2060', 'OPTIX')]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

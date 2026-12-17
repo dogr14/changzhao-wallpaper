@@ -1,0 +1,30 @@
+# Global workflow configuration for the wallpaper project.
+# The release-specific stage graph lives in workflow/releases/<id>.yaml.
+schema: 1
+
+project:
+  name: snow_camellia
+  title: 雪椿 · 枫林与月下道场
+  active_release: v06
+
+paths:
+  blender: E:/blender/blender.exe
+  wallpaper_python: .venv-wallpaper/Scripts/python.exe
+  cv_python: cv-retouch/.venv/Scripts/python.exe
+
+environments:
+  wallpaper:
+    python: "{wallpaper_python}"
+    modules: [imageio_ffmpeg, PIL, yaml]
+  cv:
+    python: "{cv_python}"
+    modules: [numpy, cv2, PIL, onnx, onnxruntime, psutil]
+
+tools:
+  blender:
+    executable: "{blender}"
+    version: "5.3.1"
+
+state_dir: logs/workflow
+release_dir: workflow/releases
+minimum_free_gb: 10

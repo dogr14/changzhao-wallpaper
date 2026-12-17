@@ -1,0 +1,19 @@
+00:00.969  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.328  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0739.png'
+00:04.453  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0740.png'
+00:04.594  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0741.png'
+00:04.750  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0742.png'
+00:04.890  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0743.png'
+00:05.031  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0744.png'
+00:05.172  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0745.png'
+00:05.312  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0746.png'
+00:05.453  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0747.png'
+00:05.594  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0748.png'
+00:05.734  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0749.png'
+00:05.875  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0750.png'
+00:06.015  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0751.png'
+00:06.140  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\mask\f0752.png'
+Eyes: [] Packed: {'f0001.png': [1280, 720], 'f0480.png': [1280, 720], 'panorama.png': [1961, 802], 'portrait.png': [8256, 5504], 'T_lacquer.png': [1254, 1254]}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

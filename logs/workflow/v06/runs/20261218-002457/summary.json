@@ -1,0 +1,55 @@
+{
+  "started_release": "v06",
+  "targets": [
+    "all"
+  ],
+  "written_at": "2026-12-18T00:24:58+08:00",
+  "outcomes": [
+    {
+      "stage": "render_1080_forest",
+      "action": "skip",
+      "status": "adopted"
+    },
+    {
+      "stage": "render_1080_dojo",
+      "action": "skip",
+      "status": "adopted"
+    },
+    {
+      "stage": "check_scenes",
+      "action": "skip",
+      "status": "adopted"
+    },
+    {
+      "stage": "compose_1080",
+      "action": "skip",
+      "status": "adopted"
+    },
+    {
+      "stage": "deliver_1080",
+      "action": "skip",
+      "status": "adopted"
+    },
+    {
+      "stage": "render_4k",
+      "action": "skip",
+      "status": "adopted"
+    },
+    {
+      "stage": "deliver_4k",
+      "action": "skip",
+      "status": "adopted"
+    },
+    {
+      "stage": "package_web",
+      "action": "skip",
+      "status": "adopted"
+    },
+    {
+      "stage": "verify_release",
+      "action": "skip",
+      "status": "ok"
+    }
+  ],
+  "state_updated": "2026-12-18T00:23:42+08:00"
+}

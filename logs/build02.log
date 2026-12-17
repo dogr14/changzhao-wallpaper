@@ -1,0 +1,13 @@
+E:\changzhao\scripts\build_shot02_dojo.py:104: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+Info: Deleted 3 data-block(s)
+ROOM AND LENS
+KAGARI 14
+E:\changzhao\scripts\build_shot02_dojo.py:562: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  s.compositing_node_group=nt
+Info: Packed 3 file(s)
+{'images': {'acer_v03.png': [1254, 1254], 'fire.png': [1254, 1254], 'hall.png': [1672, 941], 'portrait.png': [8256, 5504]}, 'num_objects': 206, 'rows': ['West 01 | flame', 'West 02 | flame', 'West 03 | flame', 'West 04 | flame', 'West 05 | flame', 'West 06 | flame', 'West 07 | flame', 'East 01 | flame', 'East 02 | flame', 'East 03 | flame', 'East 04 | flame', 'East 05 | flame', 'East 06 | flame', 'East 07 | flame'], 'frames': [241, 480]}
+Info: Saved as "shot02_dojo_v01.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

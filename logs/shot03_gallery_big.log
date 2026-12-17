@@ -1,0 +1,9 @@
+00:01.015  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.375  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\big\f0533.png'
+00:05.031  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\big\f0576.png'
+00:05.890  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\big\f0600.png'
+00:07.031  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\big\f0672.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+Error: Not freed memory blocks: 1, total unfreed memory 0.000023 MB

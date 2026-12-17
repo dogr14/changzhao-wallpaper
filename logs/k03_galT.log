@@ -1,0 +1,11 @@
+00:00.531  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot03_sakura_B_v02.blend"
+00:01.422  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+E:\changzhao\scripts\katana_gallery_v03.py:62: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=b.data.materials.new(name);m.use_nodes=True;m.node_tree.nodes.clear()
+00:06.297  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery_v03\test\f0674.png'
+00:08.891  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery_v03\test\f0602.png'
+信息: 已删除 489 个数据块
+Mesh faces 32176
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

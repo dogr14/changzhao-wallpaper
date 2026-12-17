@@ -1,0 +1,10 @@
+E:\changzhao\scripts\build_shot01_space.py:70: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+E:\changzhao\scripts\build_shot01_space.py:376: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  s.compositing_node_group=nt
+Info: Packed 4 file(s)
+Info: Saved as "shot01_space_v02.blend"
+PACKED ['A1.png', 'hydra.png', 'maple.png', 'portrait.png'] alignment 0.00014408249848688328
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

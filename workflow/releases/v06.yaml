@@ -1,0 +1,281 @@
+schema: 1
+id: v06
+title: 两幕循环 V0.6
+description: 雪椿 · 枫林与月下道场；480 帧 / 16 秒 / 30 fps。
+output_root: 05_render/preview/two_act_loop_v06
+
+vars:
+  web_dir: 06_wallpaper/SnowCamellia
+  web_zip: 06_wallpaper/SnowCamellia_4K.zip
+
+docs:
+  - docs/two-act-loop-v06.md
+  - docs/workflow.md
+
+prerequisites:
+  - path: 04_blender/scenes/shot01_stone_v06.blend
+  - path: 04_blender/scenes/shot02_silver_v07.blend
+  - path: 02_processed/shot01/portrait.png
+  - path: 02_processed/dojo_cast_v05/cast_uv.png
+  - path: 04_blender/assets/shot02_fire/camp
+    kind: dir
+  - path: 05_render/preview/two_act_loop_v03/stone_check.json
+  - path: 05_render/preview/two_act_loop_v05/dusk_check.json
+  - path: "{web_dir}/index.html"
+  - path: "{web_dir}/project.json"
+  - path: "{web_dir}/preview.jpg"
+  - path: 06_wallpaper/preview.jpg
+
+verify_stage: verify_release
+
+stages:
+  - id: render_1080_forest
+    title: 枫林 1080p 渲染与最终场景
+    needs: []
+    commands:
+      - - "{blender}"
+        - "-b"
+        - 04_blender/scenes/shot01_stone_v06.blend
+        - "-t"
+        - "6"
+        - "--python-exit-code"
+        - "1"
+        - "-P"
+        - scripts/finish_scene_v06.py
+        - "--"
+        - raw
+        - "1920"
+        - "20"
+        - "1"
+        - "240"
+    inputs:
+      - path: 04_blender/scenes/shot01_stone_v06.blend
+      - path: scripts/finish_scene_v06.py
+      - path: 04_blender/assets/shot02_fire/camp
+        kind: dir
+    outputs:
+      - path: 04_blender/scenes/shot01_maples_v08.blend
+      - template: "{out}/raw/f%04d.png"
+        start: 1
+        end: 240
+        min_bytes: 100000
+
+  - id: render_1080_dojo
+    title: 道场 1080p 渲染与最终场景
+    needs: [render_1080_forest]
+    commands:
+      - - "{blender}"
+        - "-b"
+        - 04_blender/scenes/shot02_silver_v07.blend
+        - "-t"
+        - "6"
+        - "--python-exit-code"
+        - "1"
+        - "-P"
+        - scripts/finish_scene_v06.py
+        - "--"
+        - raw
+        - "1920"
+        - "18"
+        - "241"
+        - "480"
+    inputs:
+      - path: 04_blender/scenes/shot02_silver_v07.blend
+      - path: scripts/finish_scene_v06.py
+      - path: 04_blender/assets/shot02_fire/camp
+        kind: dir
+      - path: "{out}/raw/f0001.png"
+    outputs:
+      - path: 04_blender/scenes/shot02_moon_v08.blend
+      - template: "{out}/raw/f%04d.png"
+        start: 241
+        end: 480
+        min_bytes: 100000
+
+  - id: check_scenes
+    title: 工程回读、像素投影与相机校验
+    needs: [render_1080_forest, render_1080_dojo]
+    commands:
+      - - "{blender}"
+        - "-b"
+        - 04_blender/scenes/shot01_maples_v08.blend
+        - "-t"
+        - "3"
+        - "--python-exit-code"
+        - "1"
+        - "-P"
+        - scripts/check_finish_v06.py
+      - - "{blender}"
+        - "-b"
+        - 04_blender/scenes/shot02_moon_v08.blend
+        - "-t"
+        - "3"
+        - "--python-exit-code"
+        - "1"
+        - "-P"
+        - scripts/check_finish_v06.py
+    inputs:
+      - path: 04_blender/scenes/shot01_maples_v08.blend
+      - path: 04_blender/scenes/shot02_moon_v08.blend
+      - path: scripts/check_finish_v06.py
+      - path: "{out}/raw/f0001.png"
+      - path: 02_processed/dojo_cast_v05/cast_uv.png
+      - path: 05_render/preview/two_act_loop_v03/stone_check.json
+      - path: 05_render/preview/two_act_loop_v05/dusk_check.json
+    outputs:
+      - path: "{out}/forest.npz"
+      - path: "{out}/forest.json"
+      - path: "{out}/hall.npz"
+      - path: "{out}/hall.json"
+
+  - id: compose_1080
+    title: 1080p 逐帧合成、降噪与受光分区
+    needs: [check_scenes]
+    commands:
+      - - "{cv_python}"
+        - "-B"
+        - scripts/grade_loop_v06.py
+        - "1"
+        - "480"
+    inputs:
+      - template: "{out}/raw/f%04d.png"
+        start: 1
+        end: 480
+      - path: "{out}/forest.npz"
+      - path: "{out}/hall.npz"
+      - path: 02_processed/shot01/portrait.png
+      - path: 02_processed/dojo_cast_v05/cast_uv.png
+      - path: scripts/grade_loop_v06.py
+    outputs:
+      - template: "{out}/clip/f%04d.png"
+        start: 1
+        end: 480
+        min_bytes: 100000
+      - path: "{out}/pass_1.json"
+      - path: "{out}/pass_241.json"
+
+  - id: deliver_1080
+    title: 1080p / 720p 编码、分段与解码复核
+    needs: [compose_1080]
+    commands:
+      - - "{cv_python}"
+        - "-B"
+        - scripts/deliver_loop_v06.py
+    inputs:
+      - template: "{out}/clip/f%04d.png"
+        start: 1
+        end: 480
+      - path: "{out}/pass_1.json"
+      - path: "{out}/pass_241.json"
+      - path: scripts/deliver_loop_v06.py
+    outputs:
+      - path: "{out}/two_act_loop_v06.mp4"
+      - path: "{out}/two_act_loop_v06_720p.mp4"
+      - path: "{out}/checks.json"
+      - glob: "{out}/segments/p*.mp4"
+        count: 8
+      - path: "{out}/maples_v06.mp4"
+      - path: "{out}/leaf_v06.mp4"
+      - path: "{out}/dojo_v06.mp4"
+      - path: "{out}/return_v06.mp4"
+      - path: "{out}/two_act_loop_v06_differences.json"
+      - path: "{out}/two_act_loop_v06_720p_differences.json"
+
+  - id: render_4k
+    title: 4K 原始序列渲染
+    needs: [check_scenes]
+    commands:
+      - - "{blender}"
+        - "-b"
+        - 04_blender/scenes/shot01_maples_v08.blend
+        - "-t"
+        - "6"
+        - "--python-exit-code"
+        - "1"
+        - "-P"
+        - scripts/render_uhd_v06.py
+      - - "{blender}"
+        - "-b"
+        - 04_blender/scenes/shot02_moon_v08.blend
+        - "-t"
+        - "6"
+        - "--python-exit-code"
+        - "1"
+        - "-P"
+        - scripts/render_uhd_v06.py
+    inputs:
+      - path: 04_blender/scenes/shot01_maples_v08.blend
+      - path: 04_blender/scenes/shot02_moon_v08.blend
+      - path: scripts/render_uhd_v06.py
+      - path: 04_blender/assets/shot02_fire/camp
+        kind: dir
+    outputs:
+      - template: "{out}/uhd/raw/f%04d.png"
+        start: 1
+        end: 480
+        min_bytes: 1000000
+
+  - id: deliver_4k
+    title: 4K 合成与编码
+    needs: [render_4k]
+    commands:
+      - - "{cv_python}"
+        - "-B"
+        - scripts/deliver_uhd_v06.py
+    inputs:
+      - template: "{out}/uhd/raw/f%04d.png"
+        start: 1
+        end: 480
+      - path: "{out}/forest.npz"
+      - path: "{out}/hall.npz"
+      - path: 02_processed/shot01/portrait.png
+      - path: 02_processed/dojo_cast_v05/cast_uv.png
+      - path: scripts/deliver_uhd_v06.py
+      - path: scripts/grade_loop_v06.py
+    outputs:
+      - template: "{out}/uhd/clip/f%04d.png"
+        start: 1
+        end: 480
+        min_bytes: 100000
+      - path: "{out}/uhd/checks.json"
+      - path: "{out}/two_act_loop_v06_4k.mp4"
+
+  - id: package_web
+    title: Web 壁纸 VP9 封装与项目打包
+    needs: [deliver_4k]
+    commands:
+      - - "{wallpaper_python}"
+        - "-B"
+        - scripts/package_web_v06.py
+    inputs:
+      - path: "{out}/two_act_loop_v06_4k.mp4"
+      - path: "{web_dir}/index.html"
+      - path: "{web_dir}/project.json"
+      - path: "{web_dir}/preview.jpg"
+      - path: scripts/package_web_v06.py
+    outputs:
+      - path: "{web_dir}/snow.webm"
+      - path: "{web_zip}"
+
+  - id: verify_release
+    title: 交付物校验与发布清单
+    needs: [deliver_1080, deliver_4k, package_web]
+    commands:
+      - - "{wallpaper_python}"
+        - "-B"
+        - scripts/verify_release_v06.py
+    inputs:
+      - path: "{out}/two_act_loop_v06.mp4"
+      - path: "{out}/two_act_loop_v06_720p.mp4"
+      - path: "{out}/two_act_loop_v06_4k.mp4"
+      - path: "{out}/checks.json"
+      - path: "{out}/uhd/checks.json"
+      - path: "{web_dir}/index.html"
+      - path: "{web_dir}/project.json"
+      - path: "{web_dir}/preview.jpg"
+      - path: "{web_dir}/snow.webm"
+      - path: "{web_zip}"
+      - path: 06_wallpaper/preview.jpg
+      - path: scripts/verify_release_v06.py
+    outputs:
+      - path: "{out}/release.json"

@@ -1,0 +1,6 @@
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+psutil==7.2.2
+onnx==1.23.2
+onnxruntime-directml==1.24.4

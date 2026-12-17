@@ -1,0 +1,7 @@
+00:00.484  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot03_gallery_v01.blend"
+00:02.031  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.859  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery\key\f0674.png'
+Gallery file verified 03 | Gallery at sunset | v01 [('f0001.png', (1280, 720)), ('f0480.png', (1280, 720)), ('panorama.png', (1961, 802)), ('portrait.png', (8256, 5504)), ('T_lacquer.png', (1254, 1254))]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

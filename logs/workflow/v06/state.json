@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "release": "v06",
+  "stages": {
+    "render_1080_forest": {
+      "status": "adopted",
+      "title": "枫林 1080p 渲染与最终场景",
+      "signature": "58a234502c51f61f8a619cf7a5bfc8e66da2303ebaf79bee9edb8fb967940ae1",
+      "adopted": "2026-12-18T00:23:17+08:00",
+      "output_summary": "ok",
+      "engine_version": "1.0.0"
+    },
+    "render_1080_dojo": {
+      "status": "adopted",
+      "title": "道场 1080p 渲染与最终场景",
+      "signature": "ad5b3e59fd8b8449ba652d2f27cc8837d43d900027cba1951b6e7403cb9c60b5",
+      "adopted": "2026-12-18T00:23:17+08:00",
+      "output_summary": "ok",
+      "engine_version": "1.0.0"
+    },
+    "check_scenes": {
+      "status": "adopted",
+      "title": "工程回读、像素投影与相机校验",
+      "signature": "b1c71904a2017c134b8ebb3c3fdfb0ff3419b603881e1ef4b764b32815b7327a",
+      "adopted": "2026-12-18T00:23:17+08:00",
+      "output_summary": "ok",
+      "engine_version": "1.0.0"
+    },
+    "compose_1080": {
+      "status": "adopted",
+      "title": "1080p 逐帧合成、降噪与受光分区",
+      "signature": "259efb1b9cae943ce2dfe6ee0e566d6b346652b5359c630d72475d5c3c53c49c",
+      "adopted": "2026-12-18T00:23:17+08:00",
+      "output_summary": "ok",
+      "engine_version": "1.0.0"
+    },
+    "deliver_1080": {
+      "status": "adopted",
+      "title": "1080p / 720p 编码、分段与解码复核",
+      "signature": "0e560afcd31550ae3c8b2777cd7e365a681e9888191ecef1f0c59e3b0e72ff40",
+      "adopted": "2026-12-18T00:23:17+08:00",
+      "output_summary": "ok",
+      "engine_version": "1.0.0"
+    },
+    "render_4k": {
+      "status": "adopted",
+      "title": "4K 原始序列渲染",
+      "signature": "d3b8f3554fc56350fad0a4111d1b4b94246adc9ce10409a87b4c4567d830a422",
+      "adopted": "2026-12-18T00:23:17+08:00",
+      "output_summary": "ok",
+      "engine_version": "1.0.0"
+    },
+    "deliver_4k": {
+      "status": "adopted",
+      "title": "4K 合成与编码",
+      "signature": "ef448a7cdbfa555a79a44083f627a2d1a7ce91f5d03d23529ee59460b7a4ed54",
+      "adopted": "2026-12-18T00:23:18+08:00",
+      "output_summary": "ok",
+      "engine_version": "1.0.0"
+    },
+    "package_web": {
+      "status": "adopted",
+      "title": "Web 壁纸 VP9 封装与项目打包",
+      "signature": "6d36092d96ca497da9ae418da38dd13318b140e124119143e843639f075c9685",
+      "adopted": "2026-12-18T00:23:18+08:00",
+      "output_summary": "ok",
+      "engine_version": "1.0.0"
+    },
+    "verify_release": {
+      "status": "ok",
+      "title": "交付物校验与发布清单",
+      "signature": "475c70272c7671a1c8199d235d215490c4cc5f05cb8579f33bd33677397f50b2",
+      "started": "2026-12-18T00:27:15+08:00",
+      "log": "logs/workflow/v06/runs/20261218-002714/verify_release.log",
+      "commands": [
+        [
+          ".venv-wallpaper/Scripts/python.exe",
+          "-B",
+          "scripts/verify_release_v06.py"
+        ]
+      ],
+      "engine_version": "1.0.0",
+      "finished": "2026-12-18T00:27:34+08:00",
+      "duration_seconds": 19.23,
+      "exit_code": 0,
+      "output_summary": "ok"
+    }
+  },
+  "updated": "2026-12-18T00:27:34+08:00"
+}

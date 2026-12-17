@@ -1,0 +1,10 @@
+00:01.063  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+E:\changzhao\scripts\katana_gallery_v03.py:62: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=b.data.materials.new(name);m.use_nodes=True;m.node_tree.nodes.clear()
+00:04.531  render           | Saved: 'E:\changzhao\05_render\preview\shot03_gallery_v03\studio\f0001.png'
+Info: Deleted 1 data-block(s)
+Mesh faces 32176
+Info: Saved as "katana_study_v03.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

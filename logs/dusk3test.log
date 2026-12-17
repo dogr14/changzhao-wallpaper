@@ -1,0 +1,9 @@
+00:00.531  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot02_wood_v04.blend"
+00:02.390  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.031  render           | Saved: 'E:\changzhao\05_render\preview\two_act_loop_v03\test\f0310.png'
+00:05.343  render           | Saved: 'E:\changzhao\05_render\preview\two_act_loop_v03\test\f0472.png'
+00:05.640  render           | Saved: 'E:\changzhao\05_render\preview\two_act_loop_v03\test\f0476.png'
+00:05.921  render           | Saved: 'E:\changzhao\05_render\preview\two_act_loop_v03\test\f0480.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,12 @@
+E:\changzhao\scripts\probe_dojo_fire.py:12: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+00:01.281  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+288 Camp E:\changzhao\04_blender\assets\shot02_fire\camp\smallCampfire_0048.vdb (0.36000001430511475, 0.3840000033378601, 0.800000011920929)
+288 Simple E:\changzhao\04_blender\assets\shot02_fire\Fire_01\embergen_fire_a_48.vdb (0.3247999846935272, 0.3247999846935272, 0.3431999981403351)
+00:02.172  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\grid\f0288.png'
+307 Camp E:\changzhao\04_blender\assets\shot02_fire\camp\smallCampfire_0067.vdb (0.36000001430511475, 0.335999995470047, 0.7680000066757202)
+307 Simple E:\changzhao\04_blender\assets\shot02_fire\Fire_01\embergen_fire_a_67.vdb (0.3479999899864197, 0.37119999527931213, 0.42239999771118164)
+00:02.469  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\grid\f0307.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

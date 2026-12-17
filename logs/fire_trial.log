@@ -1,0 +1,15 @@
+00:00.500  blend            | Read blend: "E:\changzhao\04_blender\scenes\shot02_fire_v02.blend"
+00:01.110  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:03.406  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0306.png'
+00:04.235  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0425.png'
+00:05.281  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0438.png'
+00:06.375  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0445.png'
+00:07.781  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0450.png'
+00:09.813  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0456.png'
+00:11.891  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0463.png'
+00:13.938  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0470.png'
+00:15.672  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0475.png'
+00:17.594  render           | Saved: 'E:\changzhao\05_render\preview\shot02_fire\trial\f0480.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

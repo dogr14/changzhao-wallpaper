@@ -1,0 +1,121 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>夕照回廊 · 武士刀 V0.3</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111017;color:#f3eadc;font:14px/1.55 "Microsoft YaHei UI",sans-serif;color-scheme:dark}
+main{margin:auto;max-width:1490px;padding:20px 3vw}
+header,nav,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,.row{justify-content:space-between}
+h1{font-family:SimSun,serif;font-weight:500;letter-spacing:.13em;margin:0;font-size:28px}h1 span{font:12px sans-serif;letter-spacing:.12em;color:#e2b987}
+section{margin-top:17px;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px}
+article{min-width:0}a{color:#eac691;text-decoration:none}button,.btn{background:#231f2b;border:1px solid #433849;padding:7px 12px;color:#dfd2cf;font:inherit;border-radius:6px;cursor:pointer}
+button:hover,.btn:hover{border-color:#efc887}button.on{color:#231921;background:#e7c28d;border-color:#e7c28d}.box{position:relative;background:radial-gradient(ellipse at 60% 18%,#403046,#252134 50%,#171522);height:clamp(510px,74vh,960px);border-radius:10px;overflow:hidden;border:1px solid #3e344a}
+canvas,.box img{width:100%;height:100%;display:block;object-fit:contain}canvas{cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+[hidden]{display:none!important}.gold{color:#e3be91;font-size:12px;letter-spacing:.12em}
+.des{color:#b9acbf;font-size:13px} .box .row{position:absolute;top:14px;left:16px;right:15px;pointer-events:none}
+#screen{width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:8px;background:#100d14}
+#right{display:grid;gap:13px;align-content:start} .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.strip button{padding:4px 4px 6px}.strip img{width:100%;margin-bottom:3px;display:block;border-radius:3px}
+footer{padding-top:13px}.caption{padding:15px 0;border-top:1px solid #383048;color:#c0b6c9}
+@media(max-width:890px){main{padding:15px}section{grid-template-columns:1fr}header{gap:13px}.box{height:65vh}h1{font-size:24px}button,.btn{font-size:12px;padding:6px 9px}}
+</style></head>
+<body><main>
+<header><h1>夕照回廊　<span>武士刀　/　V0.3</span></h1><nav>
+<a class="btn" href="../../../04_blender/assets/katana_v03/ayaka_katana_v03.glb" download>GLB 模型</a>
+<a class="btn" href="../../../04_blender/scenes/katana_study_v03.blend">Blender 工程</a>
+<a class="btn" href="loop_v03.mp4">三幕连播 ↗</a></nav></header>
+<section><article>
+<div class="box"><canvas id="view"></canvas><img id="flat" src="studio/f0001.png" hidden alt="全幅渲染"><div class="row"><span class="gold" id="title">交互模型</span><span class="des" id="note">拖动旋转 · 滚轮缩放</span></div></div>
+<footer class="row"><nav id="views"><button class="on" data-m="0">3D</button><button data-m="1">原参考</button><button data-m="2">正面渲染</button><button data-m="3">侧面渲染</button></nav><button id="reset">复位</button></footer>
+</article>
+<article id="right">
+<div class="row"><span class="gold">壁纸试映</span><a href="key/f0674.png">4K 回廊静帧 ↗</a></div>
+<video id="screen" poster="clip/f0674.png" src="loop_v03.mp4" preload="none" loop muted controls playsinline></video>
+<nav><button data-t="0">枫林</button><button data-t="8">道场</button><button data-t="16">夕照回廊</button><button data-t="23.6">过柱</button><button id="slow">半速</button></nav>
+<div class="row"><span class="gold">原帧检查</span><a href="gallery_v03.mp4">第三幕 10 秒 ↗</a></div>
+<div class="strip"></div>
+<div class="caption">第一幕保留原片木剑。第二幕在人物投影上修正弯折，保留手指与木纹。第三幕按新截图重建弧线、浅金刀镡和双穗，回廊中的穗子随风轻摆。</div>
+<div class="row"><a href="studio/f0001.png">全幅模型图 ↗</a><a href="../../../04_blender/scenes/shot03_katana_v03.blend">回廊工程 ↗</a><a href="../../../03_diffusion/ayaka_katana_v03/prompts.md">贴图提示词 ↗</a></div>
+</article></section></main>
+<script>
+const $=q=>document.querySelector(q),cv=$('#view'),flat=$('#flat'),movie=$('#screen');
+const stills=['','../../../03_diffusion/ayaka_katana_v03/reference.jpg','studio/f0001.png','oblique/f0001.png'];
+let yaw=-.18,pitch=.08,zoom=1,roll=-.39,draw=()=>{},fallback=false;
+function choose(k){
+ if(!k&&fallback)k=2;
+ flat.hidden=!k;cv.hidden=!!k;
+ if(k)flat.src=stills[k];else draw();
+ $('#title').textContent=['交互模型','参考截图','正面渲染','侧面渲染'][k];
+ $('#note').textContent=k?'':'拖动旋转 · 滚轮缩放';
+ document.querySelectorAll('[data-m]').forEach(b=>b.classList.toggle('on',Number(b.dataset.m)===k))
+}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>choose(Number(b.dataset.m)));
+$('#reset').onclick=()=>{yaw=-.18;pitch=.08;zoom=1;roll=-.39;choose(0)};
+for(const [i,title] of [['0117','枫林 · 原片'],['0310','道场 · 校正'],['0674','回廊 · 新模型']]){
+ const a=document.createElement('button');a.innerHTML='<img src="clip/f'+i+'.png">'+title;
+ a.onclick=()=>{movie.pause();window.open('clip/f'+i+'.png','_blank')};$('.strip').append(a)
+}
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{movie.currentTime=Number(b.dataset.t);movie.play()});
+$('#slow').onclick=function(){movie.playbackRate=movie.playbackRate===1 ? .5 : 1;this.classList.toggle('on',movie.playbackRate===.5)};
+let pos=null;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pos=[e.clientX,e.clientY]};
+cv.onpointermove=e=>{if(!pos)return; yaw+=(e.clientX-pos[0])*.014;pitch=Math.max(-1.3,Math.min(1.3,pitch+(e.clientY-pos[1])*.008));pos=[e.clientX,e.clientY];draw()};
+cv.onpointerup=cv.onpointercancel=()=>pos=null;cv.onwheel=e=>{e.preventDefault();zoom=Math.max(.6,Math.min(3.5,zoom*Math.exp(-e.deltaY*.001)));draw()};
+async function show(){
+ const gl=cv.getContext('webgl2',{antialias:true,alpha:true});if(!gl)throw Error('WebGL');
+ const prog=gl.createProgram();
+ function shader(t,code){const sh=gl.createShader(t);gl.shaderSource(sh,code);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(prog,sh)}
+ shader(gl.VERTEX_SHADER,`#version 300 es
+ layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec2 st;
+ uniform vec3 angle;uniform vec2 ratio;out vec3 norm;out vec2 uv;
+ mat2 rot(float a){return mat2(cos(a),sin(a),-sin(a),cos(a));}
+ vec3 go(vec3 a){a.xz=rot(angle.x)*a.xz;a.yz=rot(angle.y)*a.yz;a.xy=rot(angle.z)*a.xy;return a;}
+ void main(){vec3 pt=go(p);gl_Position=vec4(pt.xy*ratio,-pt.z*.23,1.);norm=go(n);uv=st;}`);
+ shader(gl.FRAGMENT_SHADER,`#version 300 es
+ precision highp float;in vec2 uv;in vec3 norm;out vec4 frag;
+ uniform sampler2D painted;uniform vec3 rgb;uniform vec3 surf;
+ void main(){vec3 N=normalize(norm);if(!gl_FrontFacing)N=-N;
+ vec3 base=surf.z>.5?pow(texture(painted,uv).rgb,vec3(2.2)):rgb;
+ vec3 k=normalize(vec3(-.52,.47,.84));vec3 f=normalize(vec3(1.,-.1,.65));
+ float spec=pow(max(0.,dot(N,normalize(k+vec3(0.,0.,1.)))),mix(145.,13.,surf.y));
+ vec3 col=base*(.27+max(dot(k,N),0.)*vec3(1.08,.92,.80)+max(dot(f,N),0.)*vec3(.32,.40,.63));
+ col+=spec*mix(vec3(.08),base+vec3(.21),surf.x);
+ col+=pow(1.-abs(N.z),4.)*vec3(.06,.08,.16);
+ frag=vec4(pow(col,vec3(.4545)),1.);}`);
+ gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));
+ gl.useProgram(prog);gl.enable(gl.DEPTH_TEST);
+ const raw=Uint8Array.from(atob('__GLB__'),c=>c.charCodeAt(0)),dv=new DataView(raw.buffer),size=dv.getUint32(12,true),base=28+size;
+ const g=JSON.parse(new TextDecoder().decode(raw.subarray(20,20+size))),parts=[];
+ function array(idx,n){const ac=g.accessors[idx],v=g.bufferViews[ac.bufferView],T=({5126:Float32Array,5123:Uint16Array,5125:Uint32Array})[ac.componentType];return new T(raw.buffer,base+(v.byteOffset||0)+(ac.byteOffset||0),ac.count*n)}
+ const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+ function apply(v,node,isPoint){
+ const q=node.rotation||[0,0,0,1],t=node.translation||[0,0,0],s=node.scale||[1,1,1];
+ const p=v.map((x,k)=>isPoint?x*s[k]:x);const a=cross(q,p),b=cross(q,a);
+ return p.map((x,i)=>x+2*(q[3]*a[i]+b[i])+(isPoint?t[i]:0))
+ }
+ function walk(id,path){
+ const node=g.nodes[id],tree=[node,...path];
+ if(node.name.startsWith('Wind | pendant')){const t=(node.name.endsWith('1') ? .311 : .48)/2;node.rotation=[0,Math.sin(t),0,Math.cos(t)]}
+ if(node.mesh!==undefined)for(const part of g.meshes[node.mesh].primitives){
+ const vao=gl.createVertexArray();gl.bindVertexArray(vao);
+ function attr(loc,key,n){const ix=part.attributes[key];if(ix===undefined)return;
+ let dat=array(ix,n);if(n===3){dat=dat.slice();for(let i=0;i<dat.length;i+=3){
+ let a=[dat[i],dat[i+1],dat[i+2]];for(const nd of tree)a=apply(a,nd,loc===0);dat.set(a,i)}}
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,dat,gl.STATIC_DRAW);gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,n,gl.FLOAT,false,0,0)}
+ attr(0,'POSITION',3);attr(1,'NORMAL',3);attr(2,'TEXCOORD_0',2);
+ const idx=array(part.indices,1);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,idx,gl.STATIC_DRAW);
+ parts.push([vao,idx.length,g.accessors[part.indices].componentType,g.materials[part.material].pbrMetallicRoughness]);}
+ for(const child of node.children||[])walk(child,tree);
+ }
+ for(const node of g.scenes[0].nodes)walk(node,[]);
+ const img=g.images[0],vi=g.bufferViews[img.bufferView],start=base+(vi.byteOffset||0);
+ const im=new Image();im.src=URL.createObjectURL(new Blob([raw.subarray(start,start+vi.byteLength)],{type:img.mimeType}));await im.decode();
+ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);URL.revokeObjectURL(im.src);
+ const uni=k=>gl.getUniformLocation(prog,k);
+ draw=()=>{if(cv.hidden)return;const d=Math.min(2,1950/Math.max(cv.clientHeight,cv.clientWidth));let w=Math.round(cv.clientWidth*d),h=Math.round(cv.clientHeight*d);
+ if(!w||!h)return;if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+ gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ const z=.46*zoom*Math.min(1,w/h*1.94);
+ gl.uniform3f(uni('angle'),yaw,pitch,roll);gl.uniform2f(uni('ratio'),z*h/w,z);
+ for(const [vao,count,type,m] of parts){gl.bindVertexArray(vao);gl.uniform3fv(uni('rgb'),(m.baseColorFactor||[1,1,1]).slice(0,3));gl.uniform3f(uni('surf'),m.metallicFactor,m.roughnessFactor,m.baseColorTexture?1:0);gl.drawElements(gl.TRIANGLES,count,type,0)}};
+ window.addEventListener('resize',draw);draw()
+}
+show().catch(e=>{console.warn(e);fallback=true;choose(2);$('#note').textContent='静帧预览 · 3D 需要 WebGL 2'})
+</script></body></html>

@@ -1,0 +1,9 @@
+00:01.109  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+E:\changzhao\scripts\bake_shot01_textures.py:38: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:04.469  render           | Saved: 'E:\changzhao\04_blender\assets\shot01\atlas_v05\A1_wet.png'
+00:07.547  render           | Saved: 'E:\changzhao\04_blender\assets\shot01\atlas_v05\A2_wet.png'
+{'A1': {'input': [1672, 941], 'texture': [3344, 1882], 'channel_bits': 16, 'tile_px': 1024, 'tiles': [4, 2], 'samples': 4}, 'A2': {'input': [1672, 941], 'texture': [3344, 1882], 'channel_bits': 16, 'tile_px': 1024, 'tiles': [4, 2], 'samples': 4}}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

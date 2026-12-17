@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "source": {"sha256": null, "width": null, "height": null},
+  "color": {
+    "ev": 0, "warmth": 0, "tint": 0, "contrast": 0,
+    "highlights": 0, "shadows": 0, "saturation": 0
+  },
+  "warp": {"moves": [], "protect": []},
+  "skin": {
+    "include": [], "exclude": [],
+    "strength": 0, "texture": 0.7, "radius": 0.003, "feather": 0.002
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "release": "v06",
+  "generated_at": "2026-12-18T00:27:14+08:00",
+  "overall": "ok",
+  "checks": [
+    {
+      "name": "wallpaper",
+      "python": "E:\\changzhao\\.venv-wallpaper\\Scripts\\python.exe",
+      "python_version": "3.12.16",
+      "status": "ok",
+      "detail": "imageio_ffmpeg 0.8.2, PIL 13.0.0, yaml 6.0.5",
+      "modules": {
+        "imageio_ffmpeg": {
+          "ok": true,
+          "version": "0.8.2"
+        },
+        "PIL": {
+          "ok": true,
+          "version": "13.0.0"
+        },
+        "yaml": {
+          "ok": true,
+          "version": "6.0.5"
+        }
+      },
+      "missing": []
+    },
+    {
+      "name": "cv",
+      "python": "E:\\changzhao\\cv-retouch\\.venv\\Scripts\\python.exe",
+      "python_version": "3.12.16",
+      "status": "ok",
+      "detail": "numpy 2.5.5, cv2 5.1.0, PIL 13.0.0, onnx 1.23.2, onnxruntime 1.24.4, psutil 7.2.2",
+      "modules": {
+        "numpy": {
+          "ok": true,
+          "version": "2.5.5"
+        },
+        "cv2": {
+          "ok": true,
+          "version": "5.1.0"
+        },
+        "PIL": {
+          "ok": true,
+          "version": "13.0.0"
+        },
+        "onnx": {
+          "ok": true,
+          "version": "1.23.2"
+        },
+        "onnxruntime": {
+          "ok": true,
+          "version": "1.24.4"
+        },
+        "psutil": {
+          "ok": true,
+          "version": "7.2.2"
+        }
+      },
+      "missing": []
+    },
+    {
+      "name": "blender",
+      "status": "ok",
+      "exe": "E:\\blender\\blender.exe",
+      "version": "Blender 5.3.1",
+      "detail": "Blender 5.3.1"
+    },
+    {
+      "name": "ffmpeg",
+      "status": "ok",
+      "exe": "E:\\changzhao\\.venv-wallpaper\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+      "version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "missing_encoders": [],
+      "detail": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    {
+      "name": "nvidia-smi",
+      "status": "ok",
+      "detail": "NVIDIA GeForce RTX 2060, 6144 MiB, 617.42"
+    },
+    {
+      "name": "disk",
+      "status": "ok",
+      "detail": "642.7 GiB free (minimum 10 GiB)"
+    },
+    {
+      "name": "prerequisite: 04_blender/scenes/shot01_stone_v06.blend",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 04_blender/scenes/shot02_silver_v07.blend",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 02_processed/shot01/portrait.png",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 02_processed/dojo_cast_v05/cast_uv.png",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 04_blender/assets/shot02_fire/camp/",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 05_render/preview/two_act_loop_v03/stone_check.json",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 05_render/preview/two_act_loop_v05/dusk_check.json",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 06_wallpaper/SnowCamellia/index.html",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 06_wallpaper/SnowCamellia/project.json",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 06_wallpaper/SnowCamellia/preview.jpg",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "prerequisite: 06_wallpaper/preview.jpg",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "input: 04_blender/scenes/shot01_stone_v06.blend",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "input: scripts/finish_scene_v06.py",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "input: 04_blender/assets/shot02_fire/camp/",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "doc: docs/two-act-loop-v06.md",
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "name": "doc: docs/workflow.md",
+      "status": "ok",
+      "detail": ""
+    }
+  ]
+}
