@@ -1,0 +1,9 @@
+.venv/
+.checks/
+cache/
+__pycache__/
+*.pyc
+导出_PNG/
+00_original/
+01_analysis/
+02_processed/
